@@ -22,7 +22,7 @@
     <meta property="og:description" content="Découvrez nos viennoiseries artisanales, préparées chaque matin avec passion et des ingrédients de qualité. Un voyage gourmand au cœur de la Rive-Sud.">
     <meta property="og:image" content="https://www.lebaracroissant.ca/assets/hero-2000.webp">
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://wwww.lebaracroissant.ca">
+    <meta property="twitter:url" content="https://www.lebaracroissant.ca">
     <meta property="twitter:title" content="Le Bar à Croissant">
     <meta property="twitter:description" content="Découvrez nos viennoiseries artisanales, préparées chaque matin avec passion et des ingrédients de qualité. Un voyage gourmand au cœur de la Rive-Sud.">
     <meta property="twitter:image" content="https://www.lebaracroissant.ca/assets/hero-2000.webp">
@@ -70,7 +70,37 @@
                     "closes": "14:00"
                 }
             ],
-            "priceRange": "$", 
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2026-12-24",
+                    "validThrough": "2026-12-24",
+                    "opens": "07:30",
+                    "closes": "12:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2026-12-25",
+                    "validThrough": "2026-12-26",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2026-12-31",
+                    "validThrough": "2026-12-31",
+                    "opens": "07:30",
+                    "closes": "12:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                }
+            ],
+            "priceRange": "$",
             "servesCuisine": ["French", "Bakery"],
             "sameAs": [
                 "https://www.instagram.com/lebaracroissant/",
@@ -98,6 +128,7 @@
         <nav>
             <a href="#about">Notre histoire</a>
             <a href="#specialties">Menu du moment</a>
+            <a href="#fetes">Menu des Fêtes</a>
             <a href="#gallery">Galerie</a>
             <a href="#press">Presse</a>
             <a href="#info">Nous trouver</a>
@@ -228,6 +259,191 @@
             </div>
         </section>
 
+        <!-- Temps des Fêtes 2026 : section saisonnière, à retirer après le 4 janvier 2027 -->
+        <section class="holidays" id="fetes">
+            <div class="section-content">
+                <span class="section-label">Menu Temps des Fêtes</span>
+                <h2>Nos viennoiseries des Fêtes</h2>
+                <p class="holidays-intro">Le menu du Temps des Fêtes sera disponible en boutique <strong>du jeudi au dimanche, du 11 au 31 décembre</strong>.</p>
+                <p class="holidays-tasting">Venez goûter nos 6 viennoiseries des Fêtes le vendredi 11 décembre en matinée!</p>
+            </div>
+
+            <div class="carousel" role="region" aria-roledescription="carrousel" aria-label="Viennoiseries des Fêtes">
+                <div class="carousel-viewport">
+                    <div class="carousel-track" tabindex="0">
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 6">
+                            <img
+                                src="./assets/fetes-finger-vanille-pacane-500.webp"
+                                srcset="
+                                    ./assets/fetes-finger-vanille-pacane-500.webp 500w,
+                                    ./assets/fetes-finger-vanille-pacane-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Finger vanille pacane garni de crémeux vanille et de pacanes"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Finger vanille pacane</h3>
+                                <p>Biscuit pacane, praliné pacane, crémeux vanille</p>
+                                <span class="carousel-price">6,75&nbsp;$</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 6">
+                            <img
+                                src="./assets/fetes-pannacotta-500.webp"
+                                srcset="
+                                    ./assets/fetes-pannacotta-500.webp 500w,
+                                    ./assets/fetes-pannacotta-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Pannacotta passion mangue sur viennoiserie feuilletée"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Pannacotta passion mangue</h3>
+                                <p>Biscuit brownie, pannacotta deux chocolats, compotée de mangue-passion, gel passion</p>
+                                <span class="carousel-price">6&nbsp;$</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 6">
+                            <img
+                                src="./assets/fetes-mont-blanc-500.webp"
+                                srcset="
+                                    ./assets/fetes-mont-blanc-500.webp 500w,
+                                    ./assets/fetes-mont-blanc-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Mont-Blanc à la crème de marrons surmonté d'une meringue"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Mont-Blanc</h3>
+                                <p>Biscuit aux marrons, chantilly, compotée de cassis, crème de marrons, meringue</p>
+                                <span class="carousel-price">6,25&nbsp;$</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 6">
+                            <img
+                                src="./assets/fetes-sapin-canneberge-500.webp"
+                                srcset="
+                                    ./assets/fetes-sapin-canneberge-500.webp 500w,
+                                    ./assets/fetes-sapin-canneberge-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Sapin canneberge, viennoiserie en spirale rouge et dorée"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Sapin canneberge</h3>
+                                <p>Compotée de canneberge, ganache chocolat</p>
+                                <span class="carousel-price">5,75&nbsp;$</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 6">
+                            <img
+                                src="./assets/fetes-paris-brest-500.webp"
+                                srcset="
+                                    ./assets/fetes-paris-brest-500.webp 500w,
+                                    ./assets/fetes-paris-brest-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Deux Paris-Brest garnis de namelaka noisette"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Paris-Brest</h3>
+                                <p>Namelaka noisette, gianduja, noisettes hachées</p>
+                                <span class="carousel-price">5,75&nbsp;$</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" role="group" aria-roledescription="diapositive" aria-label="6 sur 6">
+                            <img
+                                src="./assets/fetes-roll-orange-sanguine-500.webp"
+                                srcset="
+                                    ./assets/fetes-roll-orange-sanguine-500.webp 500w,
+                                    ./assets/fetes-roll-orange-sanguine-1000.webp 1000w"
+                                sizes="(max-width: 600px) 80vw, (max-width: 900px) 45vw, 350px"
+                                width="500" height="625"
+                                alt="Roll orange sanguine glacé rouge avec crémeux chocolat"
+                                loading="lazy">
+                            <div class="carousel-caption">
+                                <h3>Roll orange sanguine</h3>
+                                <p>Biscuit brownie, compote orange sanguine, crémeux deux chocolats</p>
+                                <span class="carousel-price">6&nbsp;$</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="carousel-btn prev" aria-label="Viennoiserie précédente">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true"><path d="M201.4 297.4C188.9 309.9 188.9 330.2 201.4 342.7L361.4 502.7C373.9 515.2 394.2 515.2 406.7 502.7C419.2 490.2 419.2 469.9 406.7 457.4L269.3 320L406.6 182.6C419.1 170.1 419.1 149.8 406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3L201.3 297.3z"/></svg>
+                    </button>
+                    <button type="button" class="carousel-btn next" aria-label="Viennoiserie suivante">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true"><path d="M439.1 297.4C451.6 309.9 451.6 330.2 439.1 342.7L279.1 502.7C266.6 515.2 246.3 515.2 233.8 502.7C221.3 490.2 221.3 469.9 233.8 457.4L371.2 320L233.9 182.6C221.4 170.1 221.4 149.8 233.9 137.3C246.4 124.8 266.7 124.8 279.2 137.3L439.2 297.3z"/></svg>
+                    </button>
+                </div>
+                <div class="carousel-dots"></div>
+            </div>
+
+            <div class="holidays-details">
+                <div class="holidays-card holidays-menu">
+                    <h3>Menu complet</h3>
+                    <div class="price-group">
+                        <h4>Créations des Fêtes</h4>
+                        <ul class="price-list">
+                            <li><span>Sapin canneberge</span><span class="price">5,75&nbsp;$</span></li>
+                            <li><span>Finger vanille pacane</span><span class="price">6,75&nbsp;$</span></li>
+                            <li><span>Mont-Blanc</span><span class="price">6,25&nbsp;$</span></li>
+                            <li><span>Roll orange sanguine</span><span class="price">6&nbsp;$</span></li>
+                            <li><span>Pannacotta passion mangue</span><span class="price">6&nbsp;$</span></li>
+                            <li><span>Paris-Brest</span><span class="price">5,75&nbsp;$</span></li>
+                        </ul>
+                    </div>
+                    <div class="price-group">
+                        <h4>Croissants et chocolatines</h4>
+                        <ul class="price-list">
+                            <li><span>Croissant</span><span class="price">3&nbsp;$</span></li>
+                            <li><span>Croissant caramel</span><span class="price">5,25&nbsp;$</span></li>
+                            <li><span>Croissant fromage</span><span class="price">5&nbsp;$</span></li>
+                            <li><span>Croissant aux amandes</span><span class="price">4,50&nbsp;$</span></li>
+                            <li><span>Chocolatine</span><span class="price">3,75&nbsp;$</span></li>
+                            <li><span>Chocolatine aux amandes</span><span class="price">4,50&nbsp;$</span></li>
+                            <li><span>Pain suisse</span><span class="price">4,95&nbsp;$</span></li>
+                        </ul>
+                    </div>
+                    <div class="price-group">
+                        <h4>Brioches</h4>
+                        <ul class="price-list">
+                            <li><span>Brioche cannelle</span><span class="price">4,60&nbsp;$</span></li>
+                            <li><span>Brioche pain d'épices</span><span class="price">4,25&nbsp;$</span></li>
+                            <li><span>Brioche au sucre</span><span class="price">4,25&nbsp;$</span></li>
+                        </ul>
+                    </div>
+                    <div class="price-group">
+                        <h4>Congelés</h4>
+                        <ul class="price-list">
+                            <li><span>Croissants congelés (x6)</span><span class="price">15&nbsp;$</span></li>
+                            <li><span>Chocolatines congelées (x6)</span><span class="price">19,50&nbsp;$</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="holidays-card holidays-order">
+                    <h3>Commandes pour les 23, 24, 30 et 31 décembre</h3>
+                    <ol class="order-steps">
+                        <li>Lors de votre prochain passage en boutique, profitez-en pour passer commande!</li>
+                        <li>Téléchargez et remplissez d'avance le bon de commande ci-dessous, puis apportez-le-nous à la boutique.</li>
+                    </ol>
+                    <a href="https://drive.google.com/file/d/1Rr1-yo1-uD63VrZZFEZSZzC7AG_ZpK-A/view" target="_blank" rel="noopener noreferrer" class="cta-button">Télécharger le bon de commande</a>
+
+                    <div class="order-deadlines">
+                        <h4>Date limite pour commander</h4>
+                        <ul>
+                            <li><span>Pour les 23 et 24 décembre</span><strong>jusqu'au samedi 19 décembre</strong></li>
+                            <li><span>Pour les 30 et 31 décembre</span><strong>jusqu'au dimanche 27 décembre</strong></li>
+                        </ul>
+                        <p class="order-small">Nous nous réservons le droit de clôturer les commandes avant les dates indiquées si nous avons atteint le maximum de commandes que nous pouvons accepter.</p>
+                    </div>
+
+                    <p class="order-warning"><strong>Important :</strong> les commandes des 23, 24, 30 et 31 décembre devront être payées lors de la remise du bon de commande en boutique. Nous ne prendrons pas les commandes de ces journées par téléphone.</p>
+                    <p class="order-note">En dehors de ces dates, vous pouvez nous appeler pour réserver comme à l'habitude. Consultez aussi notre <a href="#horaire-fetes">horaire des Fêtes</a>.</p>
+                </div>
+            </div>
+        </section>
+
         <section class="events" id="events">
             <div class="section-content">
                 <span class="section-label">Événements</span>
@@ -257,7 +473,7 @@
                 </div>
                 <div class="gallery-item">
                     <img 
-                        src="./assets/grid--500.webp"
+                        src="./assets/grid-10-500.webp"
                         srcset="
                             ./assets/grid-10-500.webp 500w,
                             ./assets/grid-10-1000.webp 1000w,
@@ -290,7 +506,7 @@
                 </div>
                 <div class="gallery-item">
                     <img 
-                        src="./assets/grid-500.webp"
+                        src="./assets/grid-12-500.webp"
                         srcset="
                             ./assets/grid-12-500.webp 500w,
                             ./assets/grid-12-1000.webp 1000w,
@@ -323,7 +539,7 @@
                 </div>
                 <div class="gallery-item">
                     <img 
-                        src="./assets/grid-500.webp"
+                        src="./assets/grid-11-500.webp"
                         srcset="
                             ./assets/grid-11-500.webp 500w,
                             ./assets/grid-11-1000.webp 1000w,
@@ -435,6 +651,7 @@
                         </tbody>
                     </table>
                     <p class="hours-note">ou jusqu'à rupture des stocks</p>
+                    <a href="#horaire-fetes" class="hours-holiday-link">Voir l'horaire des Fêtes →</a>
                 </div>
                 <div class="info-card">
                     <div class="info-icon">
@@ -444,6 +661,34 @@
                     <p><a href="tel:4383659520">(438) 365-9520</a></p>
                     <p><a href="mailto:contact@lebaracroissant.com">contact@lebaracroissant.com</a></p>
                 </div>
+            </div>
+
+            <!-- Temps des Fêtes 2026 : à retirer après le 4 janvier 2027 -->
+            <div class="holiday-hours" id="horaire-fetes">
+                <h3>Horaire des Fêtes</h3>
+                <div class="holiday-hours-tables">
+                    <table class="hours-table">
+                        <tbody>
+                            <tr><td><span class="day">Jeudi 24 décembre</span></td><td><span class="time">7h30 - 12h00</span></td></tr>
+                            <tr><td><span class="day">Vendredi 25 décembre</span></td><td><span class="time closed">Fermé</span></td></tr>
+                            <tr><td><span class="day">Samedi 26 décembre</span></td><td><span class="time closed">Fermé</span></td></tr>
+                            <tr><td><span class="day">Dimanche 27 décembre</span></td><td><span class="time">7h30 - 14h00</span></td></tr>
+                            <tr><td><span class="day">Lundi 28 décembre</span></td><td><span class="time closed">Fermé</span></td></tr>
+                            <tr><td><span class="day">Mardi 29 décembre</span></td><td><span class="time">7h30 - 15h00</span></td></tr>
+                        </tbody>
+                    </table>
+                    <table class="hours-table">
+                        <tbody>
+                            <tr><td><span class="day">Mercredi 30 décembre</span></td><td><span class="time">7h30 - 15h00</span></td></tr>
+                            <tr><td><span class="day">Jeudi 31 décembre</span></td><td><span class="time">7h30 - 12h00</span></td></tr>
+                            <tr><td><span class="day">Vendredi 1<sup>er</sup> janvier</span></td><td><span class="time closed">Fermé</span></td></tr>
+                            <tr><td><span class="day">Samedi 2 janvier</span></td><td><span class="time">7h30 - 15h00</span></td></tr>
+                            <tr><td><span class="day">Dimanche 3 janvier</span></td><td><span class="time">7h30 - 14h00</span></td></tr>
+                            <tr><td><span class="day">Lundi 4 janvier</span></td><td><span class="time closed">Fermé</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="hours-note">Horaire régulier en dehors de ces dates</p>
             </div>
         </section>
 

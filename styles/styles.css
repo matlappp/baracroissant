@@ -415,6 +415,367 @@ h2 {
     padding-bottom: 0;
 }
 
+/* Temps des Fêtes 2026 — à retirer après le 4 janvier 2027 */
+.holidays {
+	padding: 6rem 2rem;
+	background: var(--warm-white);
+}
+.holidays-intro {
+	font-size: 1.1rem;
+	color: var(--brown-light);
+	max-width: 640px;
+	margin: 0 auto 1.25rem;
+}
+.holidays-intro strong {
+	color: var(--brown);
+	font-weight: 600;
+}
+.holidays-tasting {
+	display: inline-block;
+	padding: 0.6rem 1.5rem 0.45rem;
+	background: var(--gold-light);
+	color: var(--brown);
+	border-radius: 999px;
+	font-size: 0.95rem;
+}
+
+.carousel {
+	max-width: 1100px;
+	margin: 3rem auto 0;
+}
+.carousel-viewport {
+	position: relative;
+}
+.carousel-track {
+	position: relative;
+	display: flex;
+	gap: 1.5rem;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scroll-padding-inline: 0.25rem;
+	scrollbar-width: none;
+	padding: 0.5rem 0.25rem 1.5rem;
+	outline: none;
+}
+.carousel-track::-webkit-scrollbar {
+	display: none;
+}
+.carousel-track:focus-visible {
+	outline: 2px solid var(--gold);
+	outline-offset: 4px;
+	border-radius: 16px;
+}
+.carousel-slide {
+	flex: 0 0 calc((100% - 3rem) / 3);
+	scroll-snap-align: start;
+	background: var(--white);
+	border-radius: 16px;
+	overflow: hidden;
+	box-shadow: 0 5px 20px var(--shadow);
+	display: flex;
+	flex-direction: column;
+}
+.carousel-slide img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+	display: block;
+}
+.carousel-caption {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	padding: 1.25rem 1.5rem 1.5rem;
+	text-align: center;
+}
+.carousel-caption h3 {
+	font-family: 'Cormorant Garamond', serif;
+	font-size: 1.5rem;
+	font-weight: 400;
+	line-height: 1.2;
+	color: var(--brown);
+	margin-bottom: 0.5rem;
+}
+.carousel-caption p {
+	flex: 1;
+	font-size: 0.9rem;
+	line-height: 1.5;
+	color: var(--brown-light);
+}
+.carousel-price {
+	align-self: center;
+	margin-top: 1rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid var(--gold-light);
+	min-width: 4rem;
+	font-weight: 600;
+	color: var(--brown);
+	letter-spacing: 1px;
+}
+.carousel-btn {
+	position: absolute;
+	top: 38%;
+	transform: translateY(-50%);
+	width: 48px;
+	height: 48px;
+	padding: 14px;
+	border: none;
+	border-radius: 50%;
+	background: var(--warm-white);
+	box-shadow: 0 4px 15px rgba(61, 35, 20, 0.2);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	z-index: 2;
+	transition: background 0.3s, opacity 0.3s;
+}
+.carousel-btn svg {
+	width: 100%;
+	height: 100%;
+	fill: var(--brown);
+	transition: fill 0.3s;
+}
+.carousel-btn:hover {
+	background: var(--gold);
+}
+.carousel-btn:hover svg {
+	fill: var(--warm-white);
+}
+.carousel-btn:focus-visible {
+	outline: 2px solid var(--brown);
+	outline-offset: 3px;
+}
+.carousel-btn:disabled {
+	opacity: 0;
+	pointer-events: none;
+}
+.carousel-btn.prev {
+	left: -24px;
+}
+.carousel-btn.next {
+	right: -24px;
+}
+.carousel-dots {
+	display: flex;
+	justify-content: center;
+	gap: 0.25rem;
+}
+.carousel-dot {
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: none;
+	background: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+.carousel-dot::before {
+	content: '';
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--gold-light);
+	transition: background 0.3s, transform 0.3s;
+}
+.carousel-dot[aria-current="true"]::before {
+	background: var(--gold);
+	transform: scale(1.25);
+}
+.carousel-dot:focus-visible {
+	outline: 2px solid var(--brown);
+	outline-offset: 1px;
+	border-radius: 50%;
+}
+
+.holidays-details {
+	max-width: 1100px;
+	margin: 4rem auto 0;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2rem;
+	align-items: start;
+}
+.holidays-card {
+	background: var(--cream);
+	border-radius: 16px;
+	padding: 2.5rem;
+}
+.holidays-card > h3 {
+	font-family: 'Cormorant Garamond', serif;
+	font-size: 1.8rem;
+	font-weight: 400;
+	line-height: 1.2;
+	text-align: center;
+	color: var(--brown);
+	margin-bottom: 1.75rem;
+}
+.holidays-card h4 {
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: var(--brown-light);
+	margin-bottom: 0.5rem;
+}
+.price-group + .price-group {
+	margin-top: 1.75rem;
+}
+.price-list {
+	list-style: none;
+}
+.price-list li {
+	display: flex;
+	align-items: baseline;
+	gap: 1rem;
+	padding: 0.45rem 0;
+	border-bottom: 1px solid rgba(203, 134, 46, 0.2);
+	font-size: 0.95rem;
+	color: var(--brown-light);
+}
+.price-list li:last-child {
+	border-bottom: none;
+}
+.price-list .price {
+	margin-left: auto;
+	white-space: nowrap;
+	font-weight: 600;
+	color: var(--brown);
+}
+.order-steps {
+	list-style: none;
+	counter-reset: step;
+	margin-bottom: 2rem;
+}
+.order-steps li {
+	counter-increment: step;
+	position: relative;
+	padding-left: 3rem;
+	margin-bottom: 1.25rem;
+	color: var(--brown-light);
+}
+.order-steps li:last-child {
+	margin-bottom: 0;
+}
+.order-steps li::before {
+	content: counter(step);
+	position: absolute;
+	left: 0;
+	top: -0.15rem;
+	width: 2rem;
+	height: 2rem;
+	padding-top: 0.2rem;
+	border-radius: 50%;
+	background: var(--brown);
+	color: var(--warm-white);
+	font-weight: 600;
+	font-size: 0.9rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.holidays-order .cta-button {
+	display: block;
+	text-align: center;
+}
+.order-deadlines {
+	margin-top: 2rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--gold-light);
+}
+.order-deadlines ul {
+	list-style: none;
+}
+.order-deadlines li {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 0 1rem;
+	padding: 0.45rem 0;
+	border-bottom: 1px solid rgba(203, 134, 46, 0.2);
+	font-size: 0.95rem;
+	color: var(--brown-light);
+}
+.order-deadlines li strong {
+	font-weight: 600;
+	color: var(--brown);
+}
+.order-small {
+	margin-top: 0.75rem;
+	font-size: 0.85rem;
+	font-style: italic;
+	line-height: 1.6;
+	color: var(--brown-light);
+}
+.order-warning {
+	margin-top: 1.75rem;
+	padding: 1rem 1.25rem;
+	background: var(--warm-white);
+	border-left: 3px solid var(--gold);
+	border-radius: 0 8px 8px 0;
+	font-size: 0.9rem;
+	line-height: 1.6;
+	color: var(--brown);
+}
+.order-warning strong {
+	font-weight: 600;
+}
+.order-note {
+	margin-top: 1.5rem;
+	font-size: 0.9rem;
+	line-height: 1.6;
+	text-align: center;
+	color: var(--brown-light);
+}
+.order-note a {
+	color: var(--brown);
+	text-decoration-color: var(--gold);
+	text-underline-offset: 3px;
+	transition: color 0.3s;
+}
+.order-note a:hover {
+	color: var(--gold);
+}
+
+.hours-holiday-link {
+	display: inline-block;
+	margin-top: 0.75rem;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.holiday-hours {
+	max-width: 760px;
+	margin: 3rem auto 0;
+	padding: 2.5rem 2rem 2rem;
+	background: var(--cream);
+	border-radius: 16px;
+	text-align: center;
+	scroll-margin-top: 110px;
+}
+.holiday-hours h3 {
+	font-family: 'Cormorant Garamond', serif;
+	font-size: 1.6rem;
+	font-weight: 400;
+	color: var(--brown);
+	margin-bottom: 1.25rem;
+}
+.holiday-hours-tables {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 2.5rem;
+}
+.holiday-hours .hours-table {
+	max-width: none;
+}
+.holiday-hours sup {
+	font-size: 0.65em;
+	line-height: 0;
+}
+
 .events {
 	padding: 6rem 2rem;
 	background: var(--warm-white);
