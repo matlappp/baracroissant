@@ -1,3 +1,8 @@
+@media (max-width: 1200px) {
+    .menu-grid {
+        --menu-cols: 3;
+    }
+}
 @media (max-width: 900px) {
     .logo img {
         height: 65px;
@@ -50,7 +55,7 @@
         height: 380px;
     }
     .menu-grid {
-        grid-template-columns: repeat(2, 1fr);
+        --menu-cols: 2;
     }
     .carousel-slide {
         flex-basis: calc((100% - 1.5rem) / 2);
@@ -104,7 +109,7 @@
         padding: 1.5rem 1rem;
     }
     .menu-grid {
-        grid-template-columns: 1fr;
+        --menu-cols: 1;
         max-width: 350px;
     }
     .press-grid {

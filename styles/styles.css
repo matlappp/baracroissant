@@ -348,13 +348,16 @@ h2 {
     margin-top: 0.5rem;
 }
 .menu-grid {
-    max-width: 1100px;
+    --menu-cols: 5;
+    max-width: 1200px;
     margin: 3rem auto 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.5rem;
 }
 .menu-category {
+    flex: 0 0 calc((100% - (var(--menu-cols) - 1) * 1.5rem) / var(--menu-cols));
     background: var(--warm-white);
     border-radius: 16px;
     overflow: hidden;
@@ -399,9 +402,18 @@ h2 {
     text-shadow: 0 1px 4px rgba(0,0,0,0.3);
 	padding: 0 1rem;
 }
+.menu-category-dates {
+    display: block;
+    margin-top: 0.3rem;
+    font-family: var(--font-title);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+}
 .menu-items {
     list-style: none;
-    padding: 1rem 1.5rem 1.5rem;
+    padding: 1rem 1rem 1.5rem;
 }
 .menu-items li {
     font-size: 0.9rem;
@@ -429,14 +441,6 @@ h2 {
 .holidays-intro strong {
 	color: var(--brown);
 	font-weight: 600;
-}
-.holidays-tasting {
-	display: inline-block;
-	padding: 0.6rem 1.5rem 0.45rem;
-	background: var(--gold-light);
-	color: var(--brown);
-	border-radius: 999px;
-	font-size: 0.95rem;
 }
 
 .carousel {
